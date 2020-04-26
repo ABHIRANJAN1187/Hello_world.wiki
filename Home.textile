@@ -1,0 +1,22 @@
+Welcome to the Hello_world wiki!
+
+hey!
+awesome to see you here!
+
+Now I am available on git_hub,I am just curious to learn new things here which are going to help my carrer!
+I am just going to code in C language ,In this page i am just coding a simple hello world program!
+<pre><code>
+#include <stdio.h>
+#include<conio.h>
+void main()
+{
+printf("hello world"):
+return 0;
+}
+
+
+
+
+
+
+</code></pre>
